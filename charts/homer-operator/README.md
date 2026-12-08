@@ -1,6 +1,6 @@
 # homer-operator
 
-![Version: 0.3.7](https://img.shields.io/badge/Version-0.3.7-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v26.11.4](https://img.shields.io/badge/AppVersion-v26.11.4-informational?style=flat-square)
+![Version: 0.3.8](https://img.shields.io/badge/Version-0.3.8-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v26.12.1](https://img.shields.io/badge/AppVersion-v26.12.1-informational?style=flat-square)
 
 A Helm chart for Homer Operator
 
